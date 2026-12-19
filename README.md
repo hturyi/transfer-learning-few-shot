@@ -52,6 +52,3 @@ Empty table cells indicate configurations that were not run.
 - Query accuracy is monitored for diagnostic purposes. Query data is not used for optimization or hyperparameter selection within an episode. Query accuracy curves are used for observation rather than early stopping.
 - When computational resources are limited, quick mode should only be used to verify functionality, not to draw final experimental conclusions.
 
-## Corrected BatchNorm experiment
-
-The existing non-BatchNorm measurements are retained. Run `python main.py --bn-only` from the project directory to replace the invalid BatchNorm measurements with five corrected episodes (12 epochs, batch size 16). The command regenerates the tables and interpretation. Until then the BatchNorm results are intentionally absent. Use the same dataset and runtime settings as the original run.
